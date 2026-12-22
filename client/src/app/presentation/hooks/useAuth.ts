@@ -18,7 +18,10 @@ export function useAuth() {
     mutationFn: (credentials: LoginDTO) => loginUser(credentials),
     onSuccess: async (result) => {
       await queryClient.invalidateQueries({ queryKey: QUERY_KEYS.session })
-      const redirect = result.redirect === "/inicio" ? "/session" : result.redirect || "/admin"
+      const redirect =
+        result.redirect === "/inicio" || result.redirect === "/admin"
+          ? "/session"
+          : result.redirect || "/admin"
       navigate(redirect)
     },
   })
