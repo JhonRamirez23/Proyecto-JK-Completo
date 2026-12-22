@@ -59,7 +59,7 @@ CREATE TABLE roles (
 );
 
 CREATE TABLE usuarios_roles (
-  id SERIAL INTEGER PRIMARY KEY,
+  id SERIAL PRIMARY KEY,
   id_usuario INTEGER REFERENCES usuarios(id),
   id_rol INTEGER REFERENCES roles(id_rol),
   UNIQUE (id_usuario, id_rol)

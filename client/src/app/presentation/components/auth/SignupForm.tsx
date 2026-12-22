@@ -108,8 +108,8 @@ export function SignupForm({ ...props }: ComponentProps<typeof Card>) {
               >
                 {isRegistering ? "Registrando..." : "Registrar"}
               </Button>
-              <FieldDescription className="text-center">
-                ¿Ya tienes una cuenta?{" "} <br />
+              <FieldDescription className="text-center text-[10px]">
+                ¿Ya tienes una cuenta?{" "}
                 <Link to="/login" className="text-[#4d1658]">
                   Inicia sesión aquí
                 </Link>
